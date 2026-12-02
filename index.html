@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="pricing-section">
+
+        <div class="heading">
+            <span class="tag">SIMPLE PRICING</span>
+            <h1>Choose Your Perfect Plan</h1>
+            <p>Flexible plans designed to help you grow and succeed.</p>
+        </div>
+
+        <div class="billing">
+            <span>Monthly</span>
+            <button class="toggle" id="billingToggle"
+                    type="button" aria-label="Switch billing cycle"
+                    aria-pressed="false">
+                <span></span>
+            </button>
+            <span>Yearly</span>
+            <small>Save 20%</small>
+        </div>
+
+        <div class="cards">
+
+            <!-- Basic Plan -->
+            <div class="card">
+                <div class="plan-icon">🌱</div>
+                <h2>Basic</h2>
+                <p class="description">Perfect for getting started.</p>
+
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="amount"
+                          data-monthly="10"
+                          data-yearly="8">10</span>
+                    <span class="period">/ month</span>
+                </div>
+
+                <p class="billed">Billed monthly</p>
+
+                <ul>
+                    <li>✓ 5 Projects</li>
+                    <li>✓ Basic Analytics</li>
+                    <li>✓ Email Support</li>
+                    <li>✓ 5 GB Storage</li>
+                </ul>
+
+                <button class="choose-btn">Get Started</button>
+            </div>
+
+            <!-- Pro Plan -->
+            <div class="card popular">
+
+                <div class="ribbon">POPULAR</div>
+
+                <div class="plan-icon">🚀</div>
+                <h2>Professional</h2>
+                <p class="description">For growing businesses.</p>
+
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="amount"
+                          data-monthly="25"
+                          data-yearly="20">25</span>
+                    <span class="period">/ month</span>
+                </div>
+
+                <p class="billed">Billed monthly</p>
+
+                <ul>
+                    <li>✓ Unlimited Projects</li>
+                    <li>✓ Advanced Analytics</li>
+                    <li>✓ Priority Support</li>
+                    <li>✓ 50 GB Storage</li>
+                    <li>✓ Team Collaboration</li>
+                </ul>
+
+                <button class="choose-btn featured-btn">Get Started</button>
+            </div>
+
+            <!-- Premium Plan -->
+            <div class="card">
+
+                <div class="ribbon best">BEST VALUE</div>
+
+                <div class="plan-icon">💎</div>
+                <h2>Premium</h2>
+                <p class="description">For maximum growth.</p>
+
+                <div class="price">
+                    <span class="currency">$</span>
+                    <span class="amount"
+                          data-monthly="50"
+                          data-yearly="40">50</span>
+                    <span class="period">/ month</span>
+                </div>
+
+                <p class="billed">Billed monthly</p>
+
+                <ul>
+                    <li>✓ Everything in Pro</li>
+                    <li>✓ Unlimited Storage</li>
+                    <li>✓ 24/7 Support</li>
+                    <li>✓ Custom Reports</li>
+                    <li>✓ Dedicated Manager</li>
+                </ul>
+
+                <button class="choose-btn">Get Started</button>
+            </div>
+
+        </div>
+
+        <p class="footer-text">✨ No hidden fees. Cancel anytime.</p>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #f8f3ff, #e9ddff);
+    min-height: 100vh;
+    color: #292044;
+}
+
+.pricing-section {
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.tag {
+    background: #eadcff;
+    color: #7138b5;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.heading h1 {
+    font-size: 38px;
+    margin: 25px 0 12px;
+}
+
+.heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+.billing {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 35px 0 45px;
+    font-weight: 600;
+}
+
+.billing small {
+    background: #e0c9ff;
+    color: #7138b5;
+    padding: 7px 12px;
+    border-radius: 20px;
+}
+
+.toggle {
+    width: 55px;
+    height: 28px;
+    background: #7b42c5;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    padding: 4px;
+}
+
+.toggle span {
+    display: block;
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.toggle.active span {
+    transform: translateX(27px);
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    position: relative;
+    background: white;
+    width: 320px;
+    padding: 35px 28px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(70, 30, 110, 0.08);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(90, 40, 150, 0.18);
+}
+
+.popular {
+    border: 2px solid #8748d0;
+    transform: scale(1.04);
+}
+
+.popular:hover {
+    transform: scale(1.04) translateY(-10px);
+}
+
+.plan-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #888;
+    font-size: 14px;
+}
+
+.price {
+    margin: 25px 0 5px;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    color: #7138b5;
+}
+
+.currency {
+    font-size: 22px;
+}
+
+.amount {
+    font-size: 48px;
+    font-weight: 750;
+}
+
+.period {
+    font-size: 13px;
+    color: #888;
+}
+
+.billed {
+    font-size: 12px;
+    color: #999;
+}
+
+.card ul {
+    list-style: none;
+    text-align: left;
+    margin: 30px 0;
+}
+
+.card li {
+    padding: 11px 0;
+    color: #555;
+    font-size: 14px;
+    border-bottom: 1px solid #f0edf5;
+}
+
+.card li::first-letter {
+    color: #7b42c5;
+}
+
+.choose-btn {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #8245c4;
+    border-radius: 10px;
+    background: white;
+    color: #8245c4;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.choose-btn:hover {
+    background: #8245c4;
+    color: white;
+    transform: scale(1.03);
+}
+
+.featured-btn {
+    background: #8245c4;
+    color: white;
+}
+
+.featured-btn:hover {
+    background: #602a9c;
+}
+
+.ribbon {
+    position: absolute;
+    top: 17px;
+    right: -34px;
+    background: #8245c4;
+    color: white;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 8px 38px;
+    transform: rotate(40deg);
+}
+
+.best {
+    background: #e7a72e;
+}
+
+.footer-text {
+    margin-top: 40px;
+    color: #777;
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+    .cards {
+        flex-wrap: wrap;
+    }
+
+    .popular {
+        transform: none;
+    }
+
+    .popular:hover {
+        transform: translateY(-10px);
+    }
+}
+
+@media (max-width: 600px) {
+    .heading h1 {
+        font-size: 28px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .billing {
+        gap: 9px;
+    }
+}
